@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6o0041/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 集大乘相論
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T32/T32n1637.xml
+    old_id: T32n1637
+hash: sha256:ec12bbb33a6a7577fc44e19e4b27031073608b14576058ec5d73e457372c7517
